@@ -6,7 +6,7 @@ This document is about how to replicate the development environment for this pro
 
 ### Clone the repository in your local
 * Run the following command to clone it in your local
-* * git clone https://github.com/coldicefisher/cs690-bus
+  * git clone https://github.com/coldicefisher/cs690-bus
 
 ### Testing
 * CD into the solution folder
