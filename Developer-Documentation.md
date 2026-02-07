@@ -1,0 +1,5 @@
+This document is about how to replicate the development environment for this project.
+
+### SDKs & Tools
+* Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in in your linux distro
+* Install Git from the official page Git [GIT](https://git.com/) or through packages in your linux distro 
